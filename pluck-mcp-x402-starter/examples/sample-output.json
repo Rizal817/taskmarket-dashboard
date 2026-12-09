@@ -1,0 +1,33 @@
+{
+  "page": {
+    "url": "https://plucklive.com/for/skincare",
+    "title": "Pluck for Skincare & Serums | Interactive AI TikTok Shop Host",
+    "headings": [
+      "# 24/7 AI video hosts that answer skincare ingredient questions live",
+      "## Top shopper questions answered live for Skincare & Serums",
+      "## Explore other ecommerce verticals"
+    ]
+  },
+  "seoAudit": {
+    "url": "https://plucklive.com/demo",
+    "seoGeoScore": 72,
+    "grade": "C",
+    "fixes": [
+      "Add og:title and og:image tags for social & link previews.",
+      "Add twitter:card meta tag.",
+      "Add Schema.org JSON-LD (Product, Offer, FAQPage) for AI search citations."
+    ]
+  },
+  "hookScore": {
+    "score": 2.04,
+    "verdict": "strong",
+    "probabilities": {
+      "0": 0.037450474261035455,
+      "1": 0.18103071768892715,
+      "2": 0.48499305876826104,
+      "3": 0.2965257492817764
+    },
+    "engine": "gemini-decision-1",
+    "latencyMs": 147
+  }
+}
